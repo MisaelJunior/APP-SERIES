@@ -1,7 +1,24 @@
 .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   background: #0d0618;
   border-bottom: 1px solid rgba(168, 85, 247, 0.4);
 }
+/* Variante usada na página 404 */
+.matrix {
+  background: #000;
+  border-bottom-color: rgba(0, 255, 65, 0.4);
+}
+.matrix .logoDestaque { color: #00ff41; }
+.matrix .ativo { background: rgba(0, 255, 65, 0.15); }
+.matrix .busca,
+.matrix .sino {
+  background: #04120a;
+  border-color: rgba(0, 255, 65, 0.3);
+}
+.matrix .pontoNotificacao { background: #00ff41; }
+.matrix .avatar { border-color: #00ff41; }
 
 .conteudo {
   display: flex;

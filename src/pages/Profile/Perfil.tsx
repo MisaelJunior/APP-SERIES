@@ -76,23 +76,23 @@ function Profile() {
           </button>
         </div>
         <div className={styles.content}>
-          <div className={styles.stat}>
+          <div className={styles.stat} onClick={() => setAbaAtiva("Movies")}>
             <h1>{todosOsFilmesAssistidos.length}</h1>
             <h2>MOVIES</h2>
           </div>
-          <div className={styles.stat}>
+          <div className={styles.stat} onClick={() => setAbaAtiva("Movies")}>
             <h1>15</h1>
             <h2>THIS YEAR</h2>
           </div>
-          <div className={styles.stat}>
+          <div className={styles.stat} onClick={() => setAbaAtiva("Ratings")}>
             <h1>7</h1>
             <h2>RATINGS</h2>
           </div>
-          <div className={styles.stat}>
+          <div className={styles.stat} onClick={() => navigate("/profile/conections")}>
             <h1>0</h1>
             <h2>FOLLOWERS</h2>
           </div>
-          <div className={styles.stat}>
+          <div className={styles.stat} onClick={() => navigate("/profile/conections")}>
             <h1>0</h1>
             <h2>FOLLOWING</h2>
           </div>

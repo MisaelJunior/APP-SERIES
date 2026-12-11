@@ -1,0 +1,130 @@
+.raiz {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+}
+
+.pagina {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #000;
+  overflow: hidden;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0.4;
+}
+
+
+.conteudo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 64px 88px;
+  text-align: center;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0.9) 0%,
+    rgba(0, 0, 0, 0.7) 55%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+.codigo {
+  font-size: 80px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: rgba(0, 255, 65, 0.6);
+}
+
+.codigoTitulo {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: rgba(0, 255, 65, 0.6);
+}
+
+.titulo {
+  font-size: 34px;
+  font-weight: 700;
+  color: #00ff41;
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.6);
+}
+
+.descricao {
+  max-width: 380px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #9dffb4;
+}
+
+.botoes {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.botao {
+  margin-top: 16px;
+  background-color: #ff0000;
+  border: 1px solid #000000;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover {
+    background: rgba(255, 0, 0, 0.6);
+  }
+}
+.botao2 {
+  margin-top: 16px;
+  background-color: #0044ff;
+  border: 1px solid #000000;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover {
+    background: rgba(0, 4, 255, 0.6);
+  }
+}
+
+@media (max-width: 600px) {
+  .conteudo {
+    padding: 48px 24px;
+  }
+}
+
+@media (max-height: 480px) {
+  .conteudo {
+    padding: 24px 40px;
+  }
+
+  .titulo {
+    font-size: 26px;
+  }
+}

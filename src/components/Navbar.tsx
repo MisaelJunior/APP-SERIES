@@ -3,12 +3,16 @@ import { NavLink, useNavigate } from "react-router-dom";
 import { useState } from "react";
 import FotoPerfil from "../assets/fotoPerfil.png";
 
-export default function Navbar() {
+interface NavbarProps {
+  variante?: "padrao" | "matrix";
+}
+
+export default function Navbar({ variante = "padrao" }: NavbarProps) {
   const navigate = useNavigate();
   const [busca, setBusca] = useState("");
 
   return (
-    <header className={styles.navbar}>
+    <header className={`${styles.navbar} ${variante === "matrix" ? styles.matrix : ""}`}>
       <div className={styles.conteudo}>
         <NavLink to="/" className={styles.logo}>
           cine<span className={styles.logoDestaque}>frame</span>
